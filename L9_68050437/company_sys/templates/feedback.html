@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Customer Feedback</h2>
+
+<textarea id="message" class="form-control"></textarea>
+
+<p>Characters : <span id="count">0</span></p>
+
+<script>
+
+let text = document.getElementById("message")
+let count = document.getElementById("count")
+
+text.addEventListener("keyup", function(){
+
+count.innerText = text.value.length
+
+})
+
+</script>
+
+{% endblock %}
